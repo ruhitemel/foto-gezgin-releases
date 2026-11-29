@@ -5,5 +5,5 @@ Bu herkese açık depoda yalnızca Mac ve Windows uygulama paketleri yayımlanı
 En son sürüm: [GitHub Releases](https://github.com/ruhitemel/foto-gezgin-releases/releases/latest)
 
 - Mac: `FotoGezgin-macOS.dmg`
-- Windows: `FotoGezgin-Windows.zip` (Node.js çalışma zamanı dahildir)
+- Windows: `FotoGezgin-Windows.exe` (kurulum dosyası; Node.js çalışma zamanı dahildir). Taşınabilir ZIP alternatifi de sürüm eklerinde bulunur.
 - Her dosyanın SHA-256 özeti de eklenir.
